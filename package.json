@@ -1,0 +1,13 @@
+{
+  "name": "Twitter UI",
+  "version": "1.0.0",
+ "scripts": {
+  "tx": "npx tailwindcss -i ./css/input.css -o ./css/output.css",
+  "build": "npm run tx && vite build"
+},
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "vite": "^7.1.6"
+  },
+  "dependencies": {}
+}
